@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>AppDeGatos</title>
+    </head>
+
+    <body>
+        <h2>AppDeGatos</h2>
+        <main>
+            <h3>Imágenes de gatos</h3>
+            <p>Haz click aqui para ver más <a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer">imágenes de gatos</a></p> <!-- el rel="noopener noreferrer" se utiliza para prevenir ataques de phishing-->
+            <a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer"><img src="https://bit.ly/fcc-relaxing-cat" alt="Gato relajado"></a>
+            
+            <hr>
+            
+            <h3>Listas de Gatos</h3>
+
+            <div>
+                <p>Cosas que los gatos <em>aman</em>:</p>
+                <ul>
+                    <li>Menta gatuna</li>
+                    <li>Apuntadores Láser</li>
+                    <li>Un tazón de leche</li>
+                    <li><s>Lasaña</s></li>
+                </ul>
+                <img src="imagenes/lasana.jpg" alt="Lasaña Exquisita">
+
+                <p>Cosas que los gatos <strong>odian</strong>:</p>
+                <ol>
+                    <li>Tratamientos antipulgas</li>
+                    <li>Truenos</li>
+                    <li>La luz brillante</li>
+                    <li>Otros gatos</li>
+                </ol>
+            </div>
+            <img src="imagenes/gatos.jpg" alt="Gatos">
+
+            <form action="/enviar-respuesta">
+                <!-- Radio Button -->
+                <label for="interior">
+                    <input id="interior" type="radio" value="interior" name="interior-exterior" checked>Interior
+                </label>
+                <br>
+                <label for="exterior">
+                    <input id="exterior" type="radio" value="exterior" name="interior-exterior">Exterior
+                </label>
+                <br>
+                <!-- Checkbox -->
+                <label for="carinoso">
+                    <input id="carinoso" type="checkbox" value="carinoso" name="personalidad" checked>Cariñoso
+                </label>
+                <br>
+                <label for="perezoso">
+                    <input id="perezoso" type="checkbox" value="perezoso" name="personalidad">Perezoso
+                </label>
+                <br>
+                <label for="energico">
+                    <input id="energico" type="checkbox" value="energico" name="personalidad">Enérgico
+                </label>
+                <br>
+                <!-- Text Field -->
+                <input type="text" placeholder="URL de la foto de tu gato favorito" required>
+                <br>
+                <!-- Submit Button -->
+                <button type="submit">Enviar</button>
+            </form>
+        </main>
+        <footer>
+            <p><small>© 2025 AppDeGatos. Todos los derechos reservados -  <a href="https://www.facebook.com/sergio.antonio.lima.santillan.247918" target="_blank" rel="noopener noreferrer">SergioDevWeb</a>.</small></p>
+        </footer>
+    </body>
+</html>
