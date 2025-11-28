@@ -1,0 +1,90 @@
+body {
+    background-color: silver;
+}
+
+.contenedor-listas {
+    background-color: white;
+}
+
+#titulo-app-gatos {
+    font-size: 30px;
+    color: green;
+    font-family: "Playwrite CZ", cursive;
+}
+
+#imagen-de-gatos {
+    width: 700px;
+    border-radius: 50%;
+    border-width: 5px;
+    border-style: solid;
+    border-color: brown;
+}
+
+#lista-gatos-aman {
+    font-size: 15px;
+    color: blueviolet;
+}
+
+#lista-gatos-odian {
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+[type= "radio"] {
+    margin: 5px;
+}
+
+input[type= "checkbox"] {
+    margin: 8px;
+}
+
+a [href="https://www.facebook.com/sergio.antonio.lima.santillan.247918"] {
+    color: blue;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+#contenedor-principal {
+    color: white;
+    padding: 5px;
+    font-size: 25px;
+    background-color: yellow;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.rectangulo {
+    padding: 5px;
+    margin: 5px;
+}
+
+.px {
+    background-color: crimson;
+    width: 200px;
+}
+
+.vw {
+    background-color: darkviolet;
+    width: 20vw;
+}
+
+.em {
+    background-color: green;
+    width: 15em;
+    font-size: 1.5em;
+}
+
+.texto-azul {
+    color: blue;
+}
+
+.texto-morado {
+    color: purple;
+}
+
+a {
+    text-decoration: purple wavy underline;
+}
+
+.sin-subrayado {
+    text-decoration: none;
+}
